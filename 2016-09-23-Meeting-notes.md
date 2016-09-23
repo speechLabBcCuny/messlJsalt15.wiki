@@ -15,3 +15,5 @@ Tasks from Felix
 * Fix time delay
 * Messjsalt15 does all this
 * Run a tensor flow LSTM on that
+Viet Anh:
+* Running supervised MVDR beamforming 
