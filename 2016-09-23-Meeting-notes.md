@@ -14,6 +14,7 @@ Tasks from Felix
 * Spectrogram from  ch0 compared to other 6
 * Fix time delay
 * Messjsalt15 does all this
-* Run a tensor flow LSTM on that
+* Run a tensor flow LSTM on that  
+
 Viet Anh:
 * Running supervised MVDR beamforming 
