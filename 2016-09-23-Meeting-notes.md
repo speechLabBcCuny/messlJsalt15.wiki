@@ -9,12 +9,15 @@ Meeting with Michael, Ni, Felix, Anh, and Min
 * [Paper](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7178061) about different kinds of ground truth masks: Erdogan, H., Hershey, J. R., Watanabe, S., & Le Roux, J. (2015). Phase-sensitive and recognition-boosted speech separation using deep recurrent neural networks. ICASSP, pp. 708-712.
 * Objective measures for measuring separation performance: [STOI](http://www.ceestaal.nl/matlab-code/), [PEASS](http://bass-db.gforge.inria.fr/peass/), [BSS_EVAL ](http://bass-db.gforge.inria.fr/bss_eval/)
 
-Tasks from Felix and Zhaoheng:
-* Create ground truths masks for each mic/file
-* Spectrogram from  ch0 compared to other 6
-* Fix time delay
-* Messjsalt15 does all this
-* Run a tensor flow LSTM on that  
 
-Viet Anh:
-* Running supervised MVDR beamforming 
+Tasks and workflow
+* Viet Anh
+ * Create the _beamformed.wav cleaned audio  
+script input: all 6 channels, the mouth mic ch0. output: single cleaned .wav file (don't forget to account for time delay between ch0 and ch1-6)  
+question: Don't we need the relative positions of the microphones and the speaker source for this? Do we know enough from the data descriptions? (10cm between horizontal mics, 19cm between vertical ...)
+* Zhaoheng 
+ * Implement 3 different scripts for ground truth masks  
+this requires computing spectrograms for _beamformed.wav and ch[1..6].wav .  
+then create ideal_amplitude, phase_sensitive, and ideal_complex scripts that output ground_truth.mask.
+* Felix 
+ * create a TensorFlow LSTM framework that takes the ch1-6 spectrogram (frame by frame) as input, and learns a model that outputs the ground_truth.mask computed above.
