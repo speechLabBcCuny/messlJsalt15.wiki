@@ -9,7 +9,7 @@ Meeting with Michael, Ni, Felix, Anh, and Min
 * [Paper](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7178061) about different kinds of ground truth masks: Erdogan, H., Hershey, J. R., Watanabe, S., & Le Roux, J. (2015). Phase-sensitive and recognition-boosted speech separation using deep recurrent neural networks. ICASSP, pp. 708-712.
 * Objective measures for measuring separation performance: [STOI](http://www.ceestaal.nl/matlab-code/), [PEASS](http://bass-db.gforge.inria.fr/peass/), [BSS_EVAL ](http://bass-db.gforge.inria.fr/bss_eval/)
 
-Tasks from Felix
+Tasks from Felix and Zhaoheng:
 * Create ground truths masks for each mic/file
 * Spectrogram from  ch0 compared to other 6
 * Fix time delay
