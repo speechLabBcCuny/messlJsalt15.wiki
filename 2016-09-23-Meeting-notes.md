@@ -6,3 +6,10 @@ Meeting with Michael, Ni, Felix, Anh, and Min
 * Code for running supervised MVDR beamforming is the last three steps of the [README](https://github.com/speechLabBcCuny/messlJsalt15/blob/master/README.md)
 * Code for computing spectrograms for CHiME3 is in [enhance_wrapper.m](https://github.com/speechLabBcCuny/messlJsalt15/blob/master/enhance_wrapper.m)
 * Wrapper for running multichannel MESSL for CHiME3 (with garbage source) is [stubI_messlMc.m](https://github.com/speechLabBcCuny/messlJsalt15/blob/master/stubI_messlMc.m)
+ 
+* Tasks from Felix
+ * Create ground truths masks for each mic/file
+ * Spectrogram from  ch0 compared to other 6
+ * Fix time delay
+ * Messjsalt15 does all this
+ * Run a tensor flow LSTM on that
