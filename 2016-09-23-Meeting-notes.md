@@ -10,7 +10,7 @@ Meeting with Michael, Ni, Felix, Anh, and Min
 * Objective measures for measuring separation performance: [STOI](http://www.ceestaal.nl/matlab-code/), [PEASS](http://bass-db.gforge.inria.fr/peass/), [BSS_EVAL ](http://bass-db.gforge.inria.fr/bss_eval/)
 
 
-Tasks and workflow
+Tasks and workflow (Now converted to github issues in this repo)
 * Viet Anh
  * Create the _beamformed.wav cleaned audio  
 script input: all 6 channels, the mouth mic ch0. output: single cleaned .wav file (don't forget to account for time delay between ch0 and ch1-6)  
