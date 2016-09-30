@@ -30,5 +30,6 @@ enhance_wrapper(@(X, fail, fs, file) stubI_supervisedMvdr(X, fail, fs, file, 0.7
  * Implement 3 different scripts for ground truth masks  
 this requires computing spectrograms for _beamformed.wav and ch[1..6].wav .  
 then create ideal_amplitude, phase_sensitive, and ideal_complex scripts that output ground_truth.mask.
+Pushed the script for generating three different masks. Try to replace the stubFun inside enhance_wrapper with stub_Masks.
 * Felix 
  * create a TensorFlow LSTM framework that takes the ch1-6 spectrogram (frame by frame) as input, and learns a model that outputs the ground_truth.mask computed above.
