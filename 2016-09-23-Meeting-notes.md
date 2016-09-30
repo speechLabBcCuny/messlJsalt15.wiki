@@ -15,16 +15,16 @@ Tasks and workflow (Now converted to github issues in this repo)
  * Create the _beamformed.wav cleaned audio  
 script input: all 6 channels, the mouth mic ch0. output: single cleaned .wav file (don't forget to account for time delay between ch0 and ch1-6)  
 
-*Step 1:
-*enhance_wrapper(@stubI_justXcorr, '/Users/VietAnh/Documents/Project/chime4/', ...
-  '/Users/VietAnh/Documents/Project/chime4/output/', [1 1], 0, 0, 2,'.CH1.wav');
-*Step 2:
-*correctCh0Delay(fullfile('/Users/VietAnh/Documents/Project/chime4/'), ...
-    fullfile('/Users/VietAnh/Documents/Project/chime4/output/data/')); 
-*Step 3:
-*enhance_wrapper(@(X, fail, fs, file) stubI_supervisedMvdr(X, fail, fs, file, 0.75, 0.85, 15), ...
-  '/Users/VietAnh/Documents/Project/chime4/', ...
-  '/Users/VietAnh/Documents/Project/chime4/output/', [1 1], 1, 0, 2, '.CH1.wav$');
+Step 1:  
+enhance_wrapper(@stubI_justXcorr, '/Users/VietAnh/Documents/Project/chime4/', ...
+  '/Users/VietAnh/Documents/Project/chime4/output/', [1 1], 0, 0, 2,'.CH1.wav');  
+Step 2:    
+correctCh0Delay(fullfile('/Users/VietAnh/Documents/Project/chime4/'), ...
+    fullfile('/Users/VietAnh/Documents/Project/chime4/output/data/'));       
+Step 3:     
+enhance_wrapper(@(X, fail, fs, file) stubI_supervisedMvdr(X, fail, fs, file, 0.75, 0.85, 15), ...
+  '/Users/VietAnh/Documents/Project/chime4/', ...     
+  '/Users/VietAnh/Documents/Project/chime4/output/', [1 1], 1, 0, 2, '.CH1.wav$');    
 
 * Zhaoheng 
  * Implement 3 different scripts for ground truth masks  
